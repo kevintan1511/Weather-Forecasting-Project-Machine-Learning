@@ -42,7 +42,7 @@ The dataset is cleaned and analyzed using Python and SQL before being visualized
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |------------|----------|
@@ -76,7 +76,7 @@ Weather_Forecasting/
 
 ---
 
-## 📊 Workflow
+##  Workflow
 
 ```text
 Weather API (Meteostat)
